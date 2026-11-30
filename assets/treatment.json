@@ -1,0 +1,315 @@
+{
+  "Pepper,_bell___Bacterial_spot": {
+    "summary": "A bacterial disease. It spreads on infected seed and seedlings, in splashing water, and on tools and hands.",
+    "look_for": [
+      "Small yellowish-green, water-soaked spots on the underside of leaves that turn dark",
+      "On fruit, raised and cracked spots with a warty look"
+    ],
+    "do_now": [
+      "Remove badly spotted leaves and keep them away from the field",
+      "Do not work among wet plants. Water at the base or by drip, not over the leaves",
+      "Plants cannot be cured once infected, so the goal is to protect healthy plants",
+      "Ask your agriculture officer which bactericide is approved locally. Copper sprays often work only partly because resistance is common"
+    ],
+    "prevent": [
+      "Use clean seed and healthy seedlings, because the bacteria often arrive on seed and transplants",
+      "Choose pepper varieties that resist bacterial spot where available",
+      "Remove crop debris after harvest, control volunteer plants, and rotate away from tomato and pepper for a year"
+    ],
+    "see_expert": "Many plants are affected, or spots have reached the fruit.",
+    "sources": [
+      "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper",
+      "https://www.aces.edu/blog/topics/crop-production/bacterial-spot-of-tomato-and-pepper/"
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "summary": "The leaf looks healthy.",
+    "look_for": ["Even green colour, no spots, no curling, no holes"],
+    "do_now": ["Keep checking the plants once a week, and more often after rain", "Water at the base of the plant and avoid wetting the leaves"],
+    "prevent": ["Space plants so air can move between them", "Remove weeds", "Clean your tools between plants", "Rotate crops each season"],
+    "see_expert": "You notice spots, curling or wilting that you cannot explain.",
+    "sources": []
+  },
+  "Potato___Early_blight": {
+    "summary": "A fungal disease that is common in warm, humid weather. It hits older leaves first and is worse on stressed plants.",
+    "look_for": [
+      "Dark brown spots with rings inside them, like a target",
+      "Yellowing around the spots, and older leaves dying first"
+    ],
+    "do_now": [
+      "Avoid overhead watering and keep leaves as dry as you can",
+      "Keep the plants well fed and watered, because stressed plants suffer more",
+      "Where the disease comes back every year, ask your agriculture officer about a protective fungicide and the right timing"
+    ],
+    "prevent": [
+      "Rotate away from potato, tomato and other related crops for at least two years",
+      "Remove nightshade weeds and volunteer potato plants",
+      "Clear crop debris after harvest",
+      "Resistant varieties do not become immune, but the damage is lighter"
+    ],
+    "see_expert": "The spots spread fast, or you are not sure it is early blight (late blight looks similar and is more serious).",
+    "sources": [
+      "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato",
+      "https://extension.colostate.edu/resource/tomato-early-blight/"
+    ]
+  },
+  "Potato___Late_blight": {
+    "summary": "A very serious disease caused by a water mold. It spreads fast in cool, wet weather and can destroy a field in days.",
+    "look_for": [
+      "Large dark brown or black patches that look greasy, often with a yellow edge",
+      "A white mildew-like growth at the edge of patches in damp weather",
+      "Dark lesions on stems, and brown-purple rot on tubers"
+    ],
+    "do_now": [
+      "Act quickly. Remove and destroy badly infected plants, and do not compost them",
+      "Contact your agriculture officer or KVK now. Protective sprays for late blight must go on before infection, so early advice matters",
+      "Do not use tubers from infected plants as seed"
+    ],
+    "prevent": [
+      "Plant certified, healthy seed tubers",
+      "Destroy cull piles and volunteer potato plants",
+      "Check fields often during cool, wet spells",
+      "Resistant varieties still show some symptoms in very favourable weather"
+    ],
+    "see_expert": "Always get this confirmed quickly. It is a community problem and your neighbours' fields are at risk too.",
+    "sources": [
+      "https://www.ag.ndsu.edu/publications/crops/late-blight-in-potato/",
+      "https://extension.umn.edu/diseases/late-blight"
+    ]
+  },
+  "Potato___healthy": {
+    "summary": "The leaf looks healthy.",
+    "look_for": ["Even green colour, no spots, no curling"],
+    "do_now": ["Keep checking the plants once a week, and more often in cool, wet weather", "Water at the base and avoid wetting the leaves"],
+    "prevent": ["Plant certified seed tubers", "Remove volunteer potato plants and nightshade weeds", "Rotate crops each season"],
+    "see_expert": "You notice dark patches, curling or wilting.",
+    "sources": []
+  },
+  "Tomato___Bacterial_spot": {
+    "summary": "A bacterial disease that likes warm, humid, rainy weather. It spreads on seed, seedlings, splashing water, tools and hands.",
+    "look_for": [
+      "Small brown circular spots on leaves with a yellow halo",
+      "Raised, scabby brown spots on fruit"
+    ],
+    "do_now": [
+      "Remove leaves with spots and keep them away from the field",
+      "Keep leaves dry. Use drip or water at the base",
+      "Plants cannot be cured once infected, so protect the healthy ones",
+      "Ask your agriculture officer which bactericide is approved locally. Copper sprays help only partly because resistance is common"
+    ],
+    "prevent": [
+      "Use clean seed and healthy seedlings, and throw away any seedlings with spots",
+      "Few or no tomato varieties resist this disease, so clean planting material matters most",
+      "Remove crop debris after harvest, control volunteer plants, and rotate away from tomato and pepper"
+    ],
+    "see_expert": "Many plants are affected, or spots have reached the fruit.",
+    "sources": [
+      "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper",
+      "https://www.aces.edu/blog/topics/crop-production/bacterial-spot-of-tomato-and-pepper/"
+    ]
+  },
+  "Tomato___Early_blight": {
+    "summary": "A fungal disease. It likes warm, wet weather and thick, crowded plants, and it starts on older leaves.",
+    "look_for": [
+      "Brown spots on lower leaves with ring patterns, like a target",
+      "Yellow leaves that turn brown and drop, moving up the plant"
+    ],
+    "do_now": [
+      "If you catch it early, remove the infected lower leaves, but never more than about one third of the plant",
+      "Keep leaves dry. Avoid overhead watering, and stake or trellis plants for airflow",
+      "Wash your hands and tools after touching infected plants",
+      "Where the disease is severe, ask your agriculture officer about a protective fungicide and its timing"
+    ],
+    "prevent": [
+      "Rotate away from tomato, potato, pepper and brinjal for at least two years",
+      "Leave enough space between plants for air to move",
+      "Remove nightshade weeds and volunteer tomato plants",
+      "Choose varieties with early blight resistance, and use clean seed"
+    ],
+    "see_expert": "The spots spread fast, or you are not sure whether it is early blight, late blight or Septoria.",
+    "sources": [
+      "https://extension.umn.edu/disease-management/early-blight-tomato",
+      "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato",
+      "https://extension.colostate.edu/resource/tomato-early-blight/"
+    ]
+  },
+  "Tomato___Late_blight": {
+    "summary": "A very serious disease caused by a water mold. It spreads fast in cool, wet weather and can destroy a crop in days.",
+    "look_for": [
+      "Grey-green, water-soaked patches that turn into large dark brown blotches",
+      "White fuzzy growth under leaves in damp weather",
+      "Firm dark brown patches on stems and fruit"
+    ],
+    "do_now": [
+      "Act quickly. Remove and destroy badly infected plants, and do not compost them",
+      "Contact your agriculture officer or KVK now. Protective sprays for late blight must go on before infection, so early advice matters",
+      "Check nearby potato and tomato plants too"
+    ],
+    "prevent": [
+      "Inspect seedlings before planting, because infected ones can arrive from other places",
+      "Remove volunteer potato plants and nightshade weeds",
+      "Check the crop often during cool, wet spells",
+      "Resistant varieties still show some symptoms in very favourable weather"
+    ],
+    "see_expert": "Always get this confirmed quickly. It can be mistaken for early blight, leaf mold or Septoria.",
+    "sources": [
+      "https://extension.umn.edu/diseases/late-blight",
+      "https://www.ag.ndsu.edu/publications/crops/late-blight-in-potato/"
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "summary": "A fungal disease that needs high humidity. It is mostly a problem in polyhouses and tunnels, and outdoors in long humid, wet spells.",
+    "look_for": [
+      "Pale green or yellow spots on the upper side of older leaves",
+      "Olive-green to grey velvety mould on the underside of those leaves"
+    ],
+    "do_now": [
+      "Lower the humidity. Open vents and doors, run fans, and prune for airflow",
+      "Do not wet the leaves, and water early in the day so they dry fast",
+      "Remove affected leaves",
+      "If it keeps spreading, ask your agriculture officer about a suitable fungicide"
+    ],
+    "prevent": [
+      "Space plants well and avoid overcrowding",
+      "Clean up fallen leaves and plant debris at the end of the season",
+      "Resistant varieties exist, but the fungus has many races, so try them on a small area first"
+    ],
+    "see_expert": "It returns every season in your tunnel or polyhouse.",
+    "sources": [
+      "https://extension.umn.edu/diseases/leaf-mold-tomato",
+      "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/PPFS-VG-52.pdf"
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "summary": "A fungal disease spread by splashing rain. It starts on the lowest leaves and works upward.",
+    "look_for": [
+      "Many small round spots with grey-white centres and dark edges",
+      "Tiny black dots in the middle of the spots",
+      "Yellowing, and lower leaves dropping off"
+    ],
+    "do_now": [
+      "Remove infected lower leaves, and do not remove too many at once",
+      "Water at the base and mulch the soil to stop splashing",
+      "Avoid working among wet plants",
+      "If it keeps spreading, ask your agriculture officer about a protective fungicide and its timing"
+    ],
+    "prevent": [
+      "Rotate crops and clear crop debris after harvest",
+      "Remove nightshade weeds",
+      "Leave enough space between plants, and use drip irrigation"
+    ],
+    "see_expert": "The disease keeps climbing the plant, or you are not sure whether it is Septoria or early blight.",
+    "sources": [
+      "https://extension.okstate.edu/programs/digital-diagnostics/plant-diseases/septoria-leaf-spot",
+      "https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato"
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "summary": "Tiny pests, not a disease. They like hot, dry, dusty weather and multiply very fast.",
+    "look_for": [
+      "Tiny yellow or white speckles on leaves, later turning bronze",
+      "Fine webbing under leaves, and tiny moving dots on the underside (a magnifying glass helps)",
+      "Dusty-looking leaves that dry up and drop"
+    ],
+    "do_now": [
+      "Check the underside of leaves at once. Early action matters because mites multiply in days",
+      "Keep plants well watered, because stressed plants suffer more",
+      "Reduce dust around the plants",
+      "Avoid broad-spectrum insecticides. They kill the helpful insects that eat mites",
+      "If the infestation is heavy, ask your agriculture officer which miticide is suitable and how to rotate products"
+    ],
+    "prevent": [
+      "Start with clean seedlings, and check new plants before bringing them in",
+      "Protect helpful insects such as ladybirds and lacewings",
+      "Scout more often during hot, dry spells"
+    ],
+    "see_expert": "Webbing is spreading, or leaves are drying up in many plants.",
+    "sources": [
+      "https://extension.usu.edu/pests/ipm/notes_ag/veg-spider-mites",
+      "https://extension.illinois.edu/insects/twospotted-spider-mite",
+      "https://extension.umd.edu/resource/expect-see-two-spotted-spider-mites-vegetables"
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "summary": "A fungal disease that likes warm temperatures and long periods of wet leaves. It is often mistaken for early blight or bacterial spot.",
+    "look_for": [
+      "Brown to black spots on leaves with faint rings and a yellow halo",
+      "Deep, pitted, sunken spots on fruit"
+    ],
+    "do_now": [
+      "Improve airflow and avoid long periods of wet leaves",
+      "Remove and destroy infected debris",
+      "Protective fungicides are the main tool, but some common fungicide groups no longer work well, so ask your agriculture officer which ones still do locally",
+      "Get the diagnosis confirmed, since it looks like other diseases"
+    ],
+    "prevent": [
+      "Use a good rotation and clear crop debris after harvest",
+      "The fungus also attacks pepper, beans and cucurbits, so avoid planting tomato next to them",
+      "No commercial tomato varieties resist it yet"
+    ],
+    "see_expert": "You are not sure what it is, or sprays are not working.",
+    "sources": [
+      "https://edis.ifas.ufl.edu/publication/PP351/pdf",
+      "https://worldveg.tind.io/record/39590/files/f0164.pdf"
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "summary": "A virus spread by whiteflies. It has no cure, and plants infected early lose most of their yield.",
+    "look_for": [
+      "Leaves curling upward with yellow edges, and smaller leaves",
+      "Stunted, bushy plants and flowers dropping"
+    ],
+    "do_now": [
+      "Remove infected plants and destroy them. Ideally control whiteflies first, and carry the plants out in a bag",
+      "Use yellow sticky traps to see how many whiteflies you have",
+      "Remove weeds that shelter whiteflies",
+      "Insecticide resistance in whiteflies is common, so ask your agriculture officer or KVK for current advice"
+    ],
+    "prevent": [
+      "Plant resistant or tolerant varieties. South India has varieties such as Sankranthi, Nandi and Vybhav from UAS Bengaluru, and resistant hybrids exist",
+      "Raise seedlings under fine insect-proof net, and plant only healthy seedlings",
+      "Do not plant near older tomato fields that already have leaf curl, and plant when whiteflies are low",
+      "Destroy the old crop soon after harvest"
+    ],
+    "see_expert": "Symptoms alone can mislead, since other problems also curl leaves. Confirm before pulling a whole field.",
+    "sources": [
+      "https://ipm.ifas.ufl.edu/pdfs/Whitefly_Mgmt.pdf",
+      "https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus",
+      "https://epubs.icar.org.in/index.php/IndHort/article/view/101931",
+      "https://agris.fao.org/search/ru/records/65df50936eef00c2cea26669"
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "summary": "A virus with no cure. It spreads on hands, tools and clothes, and can arrive on seed.",
+    "look_for": [
+      "Leaves with a patchy light and dark green mosaic pattern",
+      "Twisted or distorted leaves, stunted plants, and blotchy fruit"
+    ],
+    "do_now": [
+      "Remove infected plants and destroy them. Do not compost them",
+      "Wash hands with soap and water before touching other plants",
+      "Clean tools, stakes and tables, and work in healthy areas first",
+      "Do not smoke or chew tobacco while handling plants, because tobacco can carry a related virus"
+    ],
+    "prevent": [
+      "Use certified virus-free seed",
+      "Choose varieties marked ToMV or TMV resistant",
+      "Do not handle seedlings more than needed before planting",
+      "Control weeds, which can hold the virus"
+    ],
+    "see_expert": "Many viruses look alike, so confirm with a lab or your agriculture officer before acting on the whole crop.",
+    "sources": [
+      "https://extension.umn.edu/disease-management/tomato-viruses",
+      "https://content.ces.ncsu.edu/virus-diseases-of-greenhouse-tomato-and-their-management",
+      "https://worldveg.tind.io/record/39552/files/f0138.pdf"
+    ]
+  },
+  "Tomato___healthy": {
+    "summary": "The leaf looks healthy.",
+    "look_for": ["Even green colour, no spots, no curling, no holes"],
+    "do_now": ["Keep checking the plants once a week, and more often after rain", "Water at the base and avoid wetting the leaves"],
+    "prevent": ["Space or stake plants so air can move", "Remove weeds", "Clean your tools between plants", "Rotate crops each season"],
+    "see_expert": "You notice spots, curling or wilting that you cannot explain.",
+    "sources": []
+  }
+}
